@@ -12,4 +12,6 @@ A tiny Python program that writes one original line about the real pain of a Fri
 python3 main.py
 ```
 
+Bounty page: [One Line, Real Pain: Deploying on a Friday](https://make.fun/bounty/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5)
+
 Entered on [make.fun](https://make.fun/r/esagh3na) — referral `esagh3na`.

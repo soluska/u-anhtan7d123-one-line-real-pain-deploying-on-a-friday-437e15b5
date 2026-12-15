@@ -10,6 +10,9 @@ ENTRY = (
 
 
 def main() -> None:
+    # The bounty caps the line at 140 characters; fail loudly if it grows.
+    assert len(ENTRY) <= 140, f"entry is {len(ENTRY)} characters, over the cap"
+    assert "\n" not in ENTRY, "the entry must stay a single line"
     output = Path("/output/entry.txt")
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(ENTRY + "\n", encoding="utf-8")
